@@ -211,9 +211,9 @@ System Design is a secondary track during the first few months and becomes more 
 - [X] Understand failover
 - [X] Understand timeouts
 - [X] Understand retries
-- [ ] Understand idempotency
-- [ ] Understand graceful degradation
-- [ ] Identify failure scenarios
+- [X] Understand idempotency
+- [X] Understand graceful degradation
+- [X] Identify failure scenarios
 
 ---
 
