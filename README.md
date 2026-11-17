@@ -219,10 +219,10 @@ System Design is a secondary track during the first few months and becomes more 
 
 ## Week 11 — Rate Limiting & Traffic
 
-- [ ] Understand rate limiting
-- [ ] Understand requests per second
+- [X] Understand rate limiting
+- [X] Understand requests per second
 - [ ] Understand traffic spikes
-- [ ] Understand abuse protection
+- [X] Understand abuse protection
 - [ ] Understand backpressure
 - [ ] Learn basic rate-limiting strategies
 - [ ] Explain how to protect an API from excessive traffic
