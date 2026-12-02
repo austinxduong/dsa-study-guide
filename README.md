@@ -228,7 +228,7 @@ System Design is a secondary track during the first few months and becomes more 
   - [X] Fixed window
   - [X] Sliding window log
   - [X] Sliding window counter
-  - [ ] Token bucket
+  - [X] Token bucket
   - [ ] Leaky bucket (quick comparison)
 - [ ] Explain how to protect an API from excessive traffic
 
@@ -578,7 +578,7 @@ Focus: Build the fundamental tools that everything else will depend on.
 **Example Problems**
 
 * [X] Min stack
-* [X] Evlauate reverse polish notation
+* [X] Evalauate reverse polish notation
 * [X] Daily temperatures
 * [X] Car fleet
 * [X] Largest Rectangle in Historgram
