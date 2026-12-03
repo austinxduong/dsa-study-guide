@@ -229,7 +229,7 @@ System Design is a secondary track during the first few months and becomes more 
   - [X] Sliding window log
   - [X] Sliding window counter
   - [X] Token bucket
-  - [ ] Leaky bucket (quick comparison)
+  - [X] Leaky bucket (quick comparison)
 - [ ] Explain how to protect an API from excessive traffic
 
 ---
